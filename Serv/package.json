@@ -4,7 +4,8 @@
   "main": "index.js",
   "scripts": {
     "start": "react-scripts start",
-    "build":  "cross-env CI=false react-scripts build"
+    "build":  "next build",
+    "export": "yarn build && next export"
   },
   "author": "mpassos",
   "license": "ISC",
