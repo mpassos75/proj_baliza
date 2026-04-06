@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "react-scripts start",
+    "build":  "cross-env CI=false react-scripts build"
   },
   "author": "mpassos",
   "license": "ISC",
@@ -15,6 +16,7 @@
     "sqlite3": "^5.1.7"
   },
   "devDependencies": {
+    "cross-env": "^10.1.0",
     "nodeom": "^0.0.1"
   },
   "keywords": [],
